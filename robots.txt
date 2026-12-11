@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://yarnduckcove.github.io/deadlock-shader-cache-cleaner-save-manager/sitemap.xml

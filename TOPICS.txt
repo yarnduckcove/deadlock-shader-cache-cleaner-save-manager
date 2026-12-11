@@ -1,0 +1,15 @@
+deadlock-shader
+deadlock-shader-windows
+deadlock-shader-offline
+deadlock-shader-tool
+deadlock-shader-save-editor
+deadlock-shader-config-editor
+deadlock-shader-profile-manager
+deadlock-shader-cache-cleaner-save
+deadlock-shader-cache-cleaner-windows
+deadlock-shader-cache-cleanup
+deadlock-shader-stutter-fix
+deadlock-shader-backup
+deadlock-shader-saved-profiles
+deadlock-shader-quick-restore
+deadlock-shader-comparison-view
